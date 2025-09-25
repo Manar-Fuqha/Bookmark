@@ -1,0 +1,21 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Spice&family=Pacifico&display=swap');
+span{
+    font-family: "Pacifico", cursive;
+}
+h1{
+      /* font-family: "Bungee", sans-serif; */
+/* font-family: "Bungee Spice", sans-serif; */
+
+/* }  */
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Pacifico&display=swap'); 
+span{ font-family: "Pacifico", cursive; } 
+h1{ font-family: "Libertinus Keyboard"; 
+/* /* color: #8EC9DC;}  */
+}
+
+body{
+    background-image: url(../../backgroung.webp);
+    background-color: rgba(255,255,255,0.9);
+      background-blend-mode: screen;
+}
